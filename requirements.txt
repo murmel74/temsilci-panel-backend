@@ -10,3 +10,4 @@ ttkbootstrap
 pyinstaller
 selenium
 webdriver-manager
+uvicorn[standard]
